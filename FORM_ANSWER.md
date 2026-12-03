@@ -1,4 +1,4 @@
-Код: <ССЫЛКА>
+Код: https://github.com/aroslavklybanskij2919/pitbike-price-test
 
 Запуск (Python 3.8+, без библиотек):
 python compare.py — сравнит catalog.csv и price.csv
