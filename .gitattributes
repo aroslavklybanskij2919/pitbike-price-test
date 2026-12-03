@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# CSV храним байт в байт (BOM, CRLF), как их видит Excel
+*.csv -text
